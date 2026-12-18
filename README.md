@@ -19,7 +19,7 @@ AWS マネジメントコンソール右上の **CloudShell** を開き、以下
 
 ```bash
 # 1. リポジトリを取得（または aws_zombie_quick_check.py 単体を配置）
-git clone https://github.com/<your-account>/aws-zombie-quick-check.git
+git clone https://github.com/toshi19731229/aws-zombie-quick-check.git
 cd aws-zombie-quick-check
 
 # 2. 実 AWS へ繋ぐ前にデモモードで出力イメージを確認
