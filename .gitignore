@@ -1,0 +1,20 @@
+# Python キャッシュ・仮想環境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# 実行時レポート出力
+output/
+audit_output/
+quick_check_report.json
+*_report.json
+_tmp_*.json
+
+# OS・エディタ一時ファイル
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
