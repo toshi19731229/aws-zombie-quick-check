@@ -130,6 +130,7 @@ Low    | us-east-1       | logs      | logs.never_expire |     0.50 | /aws/lambd
 | **安全削除 Runbook・設計書** | 簡易確認コマンドのみ | **全 41 サービス安全削除チェックリスト・切り戻し手順・統制承認フロー・パラメータ設計書** |
 
 - **Pro 完全版（BOOTH 商品ページ）**: https://crzhck.booth.pm/items/9293573
+- **体系解説バイブル（Zenn Books / ¥2,000・冒頭 2 章無料）**: https://zenn.dev/cerezohack/books/21a48da2556576
 - **全体設計解説（Zenn 無料記事）**: https://zenn.dev/cerezohack/articles/892c78e4898a7d
 - **解説記事シリーズ（Qiita）**:
   - 固定費 5 選一括検出: https://qiita.com/cerezohack/items/93e4e2b5dbe8d5d592ff
